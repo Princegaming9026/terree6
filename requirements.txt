@@ -1,0 +1,4 @@
+python-telegram-bot[all]==20.7
+aiohttp==3.9.1
+internetarchive==4.1.0
+python-dotenv==1.0.0
